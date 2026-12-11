@@ -9,13 +9,13 @@ This repository accompanies an individual enrichment assignment. It organizes ch
 
 | Chapter | Topic | Notebook |
 |---|---|---|
-| 1 | Exploratory Data Analysis | `Chapter-01-Exploratory-Data-Analysis/Chapter_01.ipynb` |
-| 2 | Data and Sampling Distributions | `Chapter-02-Data-and-Sampling-Distributions/Chapter_02.ipynb` |
-| 3 | Statistical Experiments and Significance Testing | `Chapter-03-Statistical-Experiments-and-Significance-Testing/Chapter_03.ipynb` |
-| 4 | Regression and Prediction | `Chapter-04-Regression-and-Prediction/Chapter_04.ipynb` |
-| 5 | Classification | `Chapter-05-Classification/Chapter_05.ipynb` |
-| 6 | Statistical Machine Learning | `Chapter-06-Statistical-Machine-Learning/Chapter_06.ipynb` |
-| 7 | Unsupervised Learning | `Chapter-07-Unsupervised-Learning/Chapter_07.ipynb` |
+| 1 | Exploratory Data Analysis | `Introduces structured data types and the first step of any data project: summarizing and visualizing data. Covers estimates of location (mean, trimmed mean, median), estimates of variability (standard deviation, IQR, MAD), data distributions (histograms, boxplots, density plots), binary/categorical data, correlation, and exploring two or more variables.` |
+| 2 | Data and Sampling Distributions | `Explains why sampling matters even in the era of big data. Covers random sampling and bias, selection bias, regression to the mean, the sampling distribution of a statistic, the central limit theorem, the bootstrap, confidence intervals, and common distributions (normal, t, binomial, chi-square, F, Poisson, exponential, Weibull).` |
+| 3 | Statistical Experiments and Significance Testing | `Focuses on designing experiments and testing hypotheses. Covers A/B testing, null and alternative hypotheses, resampling/permutation tests, p-values and their pitfalls, t-tests, multiple testing, degrees of freedom, ANOVA, chi-square tests, multi-arm bandits, and power and sample size.` |
+| 4 | Regression and Prediction | `Covers simple and multiple linear regression, model assessment (RMSE, R², t-statistics), cross-validation, model selection and stepwise regression, factor (dummy) variables, interpreting coefficients, confounding and interactions, regression diagnostics (outliers, influential values, heteroskedasticity), and polynomial and spline regression.` |
+| 5 | Classification | `Introduces methods for predicting categorical outcomes: Naive Bayes, discriminant analysis, and logistic regression. Covers model evaluation with confusion matrices, precision, recall, ROC curves, and AUC, as well as strategies for imbalanced data (undersampling, oversampling, SMOTE).` |
+| 6 | Statistical Machine Learning | `Covers data-driven predictive methods: K-Nearest Neighbors, decision trees, and ensemble methods including bagging, random forests, and boosting (XGBoost). Discusses hyperparameter tuning, regularization, and avoiding overfitting.` |
+| 7 | Unsupervised Learning | `Explores finding structure in data without labeled outcomes. Covers Principal Component Analysis (PCA), correspondence analysis, K-means clustering, hierarchical clustering, model-based clustering (Gaussian mixture models), and scaling and handling categorical variables.` |
 
 ## Environment
 The notebooks are designed to run in **Google Colab** with Python. Each notebook will contain its own imports and any data-loading instructions needed for that chapter.
