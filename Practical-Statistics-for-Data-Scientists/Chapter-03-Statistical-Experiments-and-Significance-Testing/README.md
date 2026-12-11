@@ -1,6 +1,8 @@
 Chapter 3 – Statistical Experiments and Significance Testing
+
 Overview
 This chapter explains how statistical experiments are designed and how statistical tests evaluate observed differences. It focuses on experiments commonly used in data science, such as A/B testing, and methods for interpreting statistical evidence.
+
 Learning Objectives
 After completing this chapter, students should be able to:
 - Explain controlled experiments and A/B testing.
