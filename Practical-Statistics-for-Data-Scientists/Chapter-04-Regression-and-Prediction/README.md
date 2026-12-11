@@ -1,7 +1,7 @@
 # Chapter 4 – Regression and Prediction
-Overview
+**Overview**
 This chapter introduces regression as a statistical method for describing relationships between a response variable and one or more predictors. It covers regression for explanation and prediction, model assessment, factor variables, regression diagnostics, and methods for representing nonlinear relationships.
-Learning Objectives
+**Learning Objectives**
 After completing this chapter, students should be able to:
 - Explain response and predictor variables.
 - Fit and interpret simple and multiple linear regression.
