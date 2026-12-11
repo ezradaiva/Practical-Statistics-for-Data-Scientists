@@ -1,9 +1,10 @@
-Chapter 3 – Statistical Experiments and Significance Testing
+# Chapter 3 – Statistical Experiments and Significance Testing
 
-Overview
+**Overview**
 This chapter explains how statistical experiments are designed and how statistical tests evaluate observed differences. It focuses on experiments commonly used in data science, such as A/B testing, and methods for interpreting statistical evidence.
 
-Learning Objectives
+**Learning Objectives**
+
 After completing this chapter, students should be able to:
 - Explain controlled experiments and A/B testing.
 - Formulate null and alternative hypotheses.
@@ -15,7 +16,9 @@ After completing this chapter, students should be able to:
 - Apply ANOVA and chi-square tests.
 - Describe multi-arm bandit algorithms.
 - Estimate statistical power and sample size.
-Main Topics
+
+**Main Topics**
+
 1. A/B Testing
 2. Hypothesis Tests
 3. Resampling and Permutation Tests
