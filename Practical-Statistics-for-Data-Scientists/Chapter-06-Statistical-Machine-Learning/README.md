@@ -36,6 +36,7 @@ After completing this chapter, students should be able to:
 The notebook uses NumPy, Pandas, Matplotlib, Seaborn, and scikit-learn. It demonstrates KNN classification and regression, decision trees, bagging, random forests, gradient boosting, feature importance, cross-validation for selecting KNN neighbors, and comparison of model performance on held-out test data.
 
 **Note**: The practical examples use simulated data for learning and reproducibility. They are not presented as the original datasets from the book.
+
 **Notebook**
 
 Chapter_06_Statistical_Machine_Learning.ipynb
