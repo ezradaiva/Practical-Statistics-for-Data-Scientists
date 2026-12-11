@@ -1,6 +1,8 @@
 # Chapter 4 – Regression and Prediction
 **Overview**
+
 This chapter introduces regression as a statistical method for describing relationships between a response variable and one or more predictors. It covers regression for explanation and prediction, model assessment, factor variables, regression diagnostics, and methods for representing nonlinear relationships.
+
 **Learning Objectives**
 After completing this chapter, students should be able to:
 - Explain response and predictor variables.
@@ -15,7 +17,9 @@ After completing this chapter, students should be able to:
 - Interpret interactions and main effects.
 - Identify outliers, influential values, heteroskedasticity, and nonlinearity.
 - Describe polynomial regression, splines, and generalized additive models.
-Main Topics
+
+**Main Topics**
+
 1. Simple Linear Regression
 2. The Regression Equation, Fitted Values, and Residuals
 3. Least Squares
@@ -36,7 +40,8 @@ Main Topics
 18. Partial Residual Plots and Nonlinearity
 19. Polynomial and Spline Regression
 20. Generalized Additive Models
-Python Implementation
+**Python Implementation**
+
 The notebook uses NumPy, Pandas, Matplotlib, Seaborn, Statsmodels, and scikit-learn. It demonstrates simple and multiple regression, categorical predictors, interactions, model-fit measures, residual diagnostics, prediction intervals, train-test evaluation, cross-validation, AIC model comparison, weighted least squares, influence diagnostics, heteroskedasticity testing, polynomial regression, and an optional GAM example.
 
 Note: The practical examples use simulated data for learning and reproducibility. They are not presented as the original datasets from the book. The GAM example is optional and requires the pygam package.
